@@ -1,5 +1,8 @@
 [Welcome to the LibreScore wiki!](https://github.com/composarc/LibreScore/wiki/Home/)
 
+https://composarc.github.io/LibreScore/public/index.html
+
+
 
 <script src="./js
 
